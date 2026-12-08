@@ -31,3 +31,5 @@ npm run dev
 - `/contact-us` — Contact
 - `/login` — Sign in
 - `/register` — Register
+
+The GitHub Pages deployment is built from `main` with the repository base path and hash-based routing, so direct navigation works on the project site.
